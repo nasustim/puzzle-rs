@@ -1,6 +1,6 @@
 setup:
 	cargo install trunk
-	rustup target add wasm32-wasip2
+	rustup target add wasm32-unknown-unknown
 
 run:
 	trunk serve --open
